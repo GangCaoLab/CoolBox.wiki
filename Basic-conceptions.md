@@ -34,6 +34,9 @@ Create a bigWig track:
 >>> from coolbox.api import BigWig
 >>> bw = BigWig("path/to/bigwig")
 ```
+### Properties
+All track's properties(feature) which directly associate with it's appearance are stored in a dictionary `self.properties`. This dictionary is the bridge between the API and plotting system. But modify it directly is not recommanded, you should use the `Feature` object to modify the features of track, 
+see [Feature](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#feature) section.
 
 ## Frame
 

@@ -20,4 +20,4 @@ Show browser:
 
 * [Installation page](https://github.com/Nanguage/CoolBox/wiki/Installation): See how to install CoolBox.
 * [Jupyter notebook walkthrough](https://github.com/Nanguage/CoolBox/blob/master/demo/coolbox_guide.ipynb): More practical usage examples.
-* [Basic conceptions]()
+* [Basic conceptions](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions)

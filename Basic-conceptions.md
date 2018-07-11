@@ -1,12 +1,13 @@
-CoolBox draws on the API design of ggplot2, the idea of "Grammar of Graphics". In CoolBox you can compose tracks and features together to a complex object with "+" operator, just like in ggplot2. This allows us to create our own genome browser object easily and flexibly.
+CoolBox draws on the API design of ggplot2, the idea of "Grammar of Graphics". In CoolBox you can compose tracks and features together to a complex object 
+with `+` operator, just like in ggplot2. This allows us to create our own genome browser object easily and flexibly.
 
 There are 6 kinds of basic graphic elements defined in the CoolBox API:
-+ Track
-+ Feature
-+ Coverage
-+ Frame
-+ Widgets Panel
-+ Browser
++ [Track](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#track)
++ [Feature](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#feature)
++ [Coverage](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#coverage)
++ [Frame](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#frame)
++ [Widgets Panel](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#widgets_panel)
++ [Browser](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#browser)
 
 ## Track
 Track is the most basic element in CoolBox API. Track is used to represent a object which is associated with a chromosome interval. 
@@ -34,9 +35,13 @@ Create a bigWig track:
 >>> from coolbox.api import BigWig
 >>> bw = BigWig("path/to/bigwig")
 ```
-### Properties
+
+### Track's properties
 All track's properties(feature) which directly associate with it's appearance are stored in a dictionary `self.properties`. This dictionary is the bridge between the API and plotting system. But modify it directly is not recommanded, you should use the `Feature` object to modify the features of track, 
 see [Feature](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#feature) section.
+
+### Track's Coverages
+The coverages of a track is stored in a list object, it is the track object's attribute `self.coverages`. more about coverages see [Coverage](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#coverage) section.
 
 ## Frame
 
@@ -74,4 +79,39 @@ frame = XAxis() +\
         XAxis()
 ```
 
+### Track container
+
+The tracks in the frame is stored in a list object, it's `self.tracks`.
+
 ## Feature
+
+Feature denote the properties of `Track` and `Frame`. `Feature` objects are used to modify the appearance and behavior of track and frame.
+In CoolBox, the composition between track and feature also use the `+` operator. For example, we add a `Color` feature to a bigwig track:
+
+![](./img/ex2.png)
+
+Now, CoolBox support fllowing types of features:
+
+| Feature Type | CoolBox API | Description |
+| :----------: | :---------: | :---------: |
+| Color | `CoolBox.api.Color` | Feature for modify track's color. |
+| ColorMap | `CoolBox.api.ColorMap` | Feature for modify HiC(Cool) track's color. |
+| TrackHeight | `CoolBox.api.TrackHeight` | Track's height, unit: cm. |
+| Inverted | `CoolBox.api.Inverted` | Feature for invert the orientation of track. |
+| Title | `CoolBox.api.Title` | Track title. |
+| MaxValue | `CoolBox.api.MaxValue` | Maximum value of the track. |
+| MinValue | `CoolBox.api.MinValue` | Minimum value of the track. |
+| ShowDataRange | `CoolBox.api.ShowDataRange` | ShowDataRange or not. |
+
+### Frame feature
+
+`FrameFeature` is a special kind of `Feature`, it is used to modify the properties of frame.
+Now only has a kind of `FrameFeature`, it is `FrameTitle`, it is used to add title to the frame. 
+
+### with statement
+
+There are an another more convenienty way to add features to more than one tracks.
+You can use Python's "with statement" with the `Feature` object, the tracks created under the with block
+will have corresponding properties. For example:
+
+![](./img/ex3.png)

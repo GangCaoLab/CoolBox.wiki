@@ -52,9 +52,7 @@ Here, we have constucted an frame contain two tracks: a xaxis track and a bigwig
 In the Frame level, you can draw the figure by call the `.plot` method, it takes three required parameters:
 `chrom`, `start` and `end`, which denote a region of genome. For example:
 
-``` Python
->>> frame.plot("chr1", 1000000, 2000000)
-```
+![](./img/ex1.png)
 
 It will draw the frame under the genome region 'chr1:1000000-2000000', and return a `matplotlib.figure.Figure` object. Actually, you can even use a single expression to create a very complex frame object, which contain many tracks, features and coverages. In most situation CoolBox will determine the operational priority correctlly. For example:
 

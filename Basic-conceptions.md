@@ -57,7 +57,7 @@ Here, we have constucted an frame contain two tracks: a xaxis track and a bigwig
 In the Frame level, you can draw the figure by call the `.plot` method, it takes three required parameters:
 `chrom`, `start` and `end`, which denote a region of genome. For example:
 
-![](./img/ex1.png)
+![](./img/basic-conceptions/ex1.png)
 
 It will draw the frame under the genome region 'chr1:1000000-2000000', and return a `matplotlib.figure.Figure` object. Actually, you can even use a single expression to create a very complex frame object, which contain many tracks, features and coverages. In most situation CoolBox will determine the operational priority correctlly. For example:
 
@@ -88,7 +88,7 @@ The tracks in the frame is stored in a list object, it's `self.tracks`.
 Feature denote the properties of `Track` and `Frame`. `Feature` objects are used to modify the appearance and behavior of track and frame.
 In CoolBox, the composition between track and feature also use the `+` operator. For example, we add a `Color` feature to a bigwig track:
 
-![](./img/ex2.png)
+![](./img/basic-conceptions/ex2.png)
 
 Now, CoolBox support fllowing types of features:
 
@@ -114,13 +114,13 @@ There are an another more convenienty way to add features to more than one track
 You can use Python's "with statement" with the `Feature` object, the tracks created under the with block
 will have corresponding properties. For example:
 
-![](./img/ex3.png)
+![](./img/basic-conceptions/ex3.png)
 
 ### `*` operator
 
 In addition, you can use `*` operator add feature to all tracks in a frame. For example:
 
-![](./img/ex4.png)
+![](./img/basic-conceptions/ex4.png)
 
 
 ## Coverage

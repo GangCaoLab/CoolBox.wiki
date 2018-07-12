@@ -115,3 +115,13 @@ You can use Python's "with statement" with the `Feature` object, the tracks crea
 will have corresponding properties. For example:
 
 ![](./img/ex3.png)
+
+### `*` operator
+
+In addition, you can use `*` operator add feature to all tracks in a frame. For example:
+
+![](./img/ex4.png)
+
+
+## Coverage
+

@@ -43,6 +43,8 @@ see [Feature](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#feature
 ### Track's Coverages
 The coverages of a track is stored in a list object, it is the track object's attribute `self.coverages`. more about coverages see [Coverage](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#coverage) section.
 
+More detail about each kind of tracks, see their own wiki page.
+
 ## Frame
 
 Then, the upper level graphic element is `Frame`, which means a stack of tracks. Frame object can be
@@ -125,3 +127,53 @@ In addition, you can use `*` operator add feature to all tracks in a frame. For 
 
 ## Coverage
 
+Coverage is the graphic element on the upper layer of tracks. The composition rule about coverage is
+similar to `Feature` (`+`, `*` operator and `with statement`).
+
+More details see [Coverage]().
+
+
+## Browser and Widget Panel
+
+`Browser` object is the top level element in CoolBox, it support the GUI for explore the genome data.
+By using browser, you can plot the frame by GUI widgets,
+instead of call the `.plot` method everytime when the genome region is changed.
+
+There are two different way to create browser object, by instantiate `coolbox.api.Browser` class,
+or `+` the `Frame` with `WidgetsPanel`.
+
+For example:
+
+```Python
+>>> bsr = Browser(frame)
+```
+
+Or,
+
+```Python
+>>> bsr = frame + WidgetsPanel()
+```
+
+And, when you want to show the frame and browser's GUI panel, just call `.show` method, for example:
+
+![](./img/basic-conceptions/ex5.png)
+
+## Composition rule
+
+The composition rule of CoolBox elements:
+
+```
+Track + Track = Frame
+Track + Feature = Track
+Track + Coverage = Track
+Frame + Track = Frame
+Frame + Coverage = Frame
+Frame + Feature = Frame
+Frame + FrameFeature = Frame
+Frame + Frame = Frame
+Frame + WidgetsPanel = Browser
+Coverage + Feature = Coverage
+
+Frame * Feature = Frame
+Frame * Coverage = Frame
+```

@@ -6,8 +6,8 @@ There are 6 kinds of basic graphic elements defined in the CoolBox API:
 + [Feature](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#feature)
 + [Coverage](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#coverage)
 + [Frame](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#frame)
-+ [Widgets Panel](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#widgets_panel)
-+ [Browser](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#browser)
++ [Widgets Panel](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#browser-and-widget-panel)
++ [Browser](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#browser-and-widget-panel)
 
 ## Track
 Track is the most basic element in CoolBox API. Track is used to represent a object which is associated with a chromosome interval. 

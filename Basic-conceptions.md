@@ -15,8 +15,8 @@ Now, CoolBox support fllowing tracks:
 
 | Track Type  | CoolBox API | Description | 
 | :---------: | :---------: | :---------: |
-| XAxis | `coolbox.api.XAxis` | X axis of genome. |
-| Spacer | `coolbox.api.Spacer` | For add vertical space between two tracks. |
+| [XAxis](https://github.com/Nanguage/CoolBox/wiki/Pseudo#xaxis) | `coolbox.api.XAxis` | X axis of genome. |
+| [Spacer](https://github.com/Nanguage/CoolBox/wiki/Pseudo#spacer) | `coolbox.api.Spacer` | For add vertical space between two tracks. |
 | bigWig | `coolbox.api.BigWig` | Track of bigWig file. |
 | bedgraph | `coolbox.api.BedGraph` | Track of bedgraph file. |
 | BED | `coolbox.api.Bed` | Track of Bed file, for visualization genome annotation,like refSeq genes chromatin states. |

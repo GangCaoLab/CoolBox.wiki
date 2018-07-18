@@ -13,13 +13,13 @@ There are 6 kinds of basic graphic elements defined in the CoolBox API:
 Track is the most basic element in CoolBox API. Track is used to represent a object which is associated with a chromosome interval. 
 Now, CoolBox support fllowing tracks:
 
-| Track Type  | CoolBox API | Description | 
+| Track Type  | CoolBox API | Description |
 | :---------: | :---------: | :---------: |
 | [XAxis](https://github.com/Nanguage/CoolBox/wiki/Pseudo#xaxis) | `coolbox.api.XAxis` | X axis of genome. |
 | [Spacer](https://github.com/Nanguage/CoolBox/wiki/Pseudo#spacer) | `coolbox.api.Spacer` | For add vertical space between two tracks. |
-| bigWig | `coolbox.api.BigWig` | Track of bigWig file. |
-| bedgraph | `coolbox.api.BedGraph` | Track of bedgraph file. |
-| BED | `coolbox.api.Bed` | Track of Bed file, for visualization genome annotation,like refSeq genes chromatin states. |
+| BigWig | `coolbox.api.BigWig` | Track of bigWig file. |
+| BedGraph | `coolbox.api.BedGraph` | Track of bedgraph file. |
+| Bed | `coolbox.api.Bed` | Track of Bed file, for visualization genome annotation,like refSeq genes chromatin states. |
 | TAD | `coolbox.api.TAD` | Track for show TAD(topologically associated domains). |
 | Arcs | `coolbox.api.Arcs` | Show the chromosome interactions get from ChIA-PET or Hi-C data. |
 | Cool | `coolbox.api.Cool` | Show the chromosome contact matrix from Hi-C data, accept [cooler](https://github.com/mirnylab/cooler)'s `.cool` format. |
@@ -103,6 +103,7 @@ Now, CoolBox support fllowing types of features:
 | Title | `CoolBox.api.Title` | Track title. |
 | MaxValue | `CoolBox.api.MaxValue` | Maximum value of the track. |
 | MinValue | `CoolBox.api.MinValue` | Minimum value of the track. |
+| HistStyle | `CoolBox.api.HistStyle` | Style of BigWig and BedGraph track. |
 | ShowDataRange | `CoolBox.api.ShowDataRange` | ShowDataRange or not. |
 
 ### Frame feature

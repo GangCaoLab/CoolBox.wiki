@@ -6,4 +6,4 @@
 
 ## Tracks
 + [Pseudo](https://github.com/Nanguage/CoolBox/wiki/Pseudo)
-+ [BigWig]()
++ [BigWig and BedGraph](https://github.com/Nanguage/CoolBox/wiki/BigWig-and-BedGraph)

@@ -7,4 +7,4 @@
 ## Tracks
 + [Pseudo](./Pseudo)
 + [BigWig and BedGraph](./BigWig-and-BedGraph)
-+ [Hi-C](./HiC)
++ [Hi-C](./Hi\-C)

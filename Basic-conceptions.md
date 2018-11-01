@@ -15,10 +15,10 @@ Now, CoolBox support fllowing tracks:
 
 | Track Type  | CoolBox API | Description |
 | :---------: | :---------: | :---------: |
-| [XAxis](./Pseudo.md#XAxis) | `coolbox.api.XAxis` | X axis of genome. |
-| [Spacer](./Pseudo.md#Spacer) | `coolbox.api.Spacer` | For add vertical space between two tracks. |
-| [BigWig](./BigWig-and-BedGraph.md#BigWig) | `coolbox.api.BigWig` | Track of bigWig file. |
-| [BedGraph](./BigWig-and-BedGraph.md#BedGraph) | `coolbox.api.BedGraph` | Track of bedgraph file. |
+| [XAxis](./Pseudo#XAxis) | `coolbox.api.XAxis` | X axis of genome. |
+| [Spacer](./Pseudo#Spacer) | `coolbox.api.Spacer` | For add vertical space between two tracks. |
+| [BigWig](./BigWig-and-BedGraph#BigWig) | `coolbox.api.BigWig` | Track of bigWig file. |
+| [BedGraph](./BigWig-and-BedGraph#BedGraph) | `coolbox.api.BedGraph` | Track of bedgraph file. |
 | Bed | `coolbox.api.Bed` | Track of Bed file, for visualization genome annotation,like refSeq genes chromatin states. |
 | TAD | `coolbox.api.TAD` | Track for show TAD(topologically associated domains). |
 | Arcs | `coolbox.api.Arcs` | Show the chromosome interactions get from ChIA-PET or Hi-C data. |
@@ -38,7 +38,7 @@ Create a bigWig track:
 
 ### Track's properties
 All track's properties(feature) which directly associate with it's appearance are stored in a dictionary `self.properties`. This dictionary is the bridge between the API and plotting system. But modify it directly is not recommanded, you should use the `Feature` object to modify the features of track, 
-see [Feature](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#feature) section.
+see [Feature](./Basic-conceptions#feature) section.
 
 ### Track's Coverages
 The coverages of a track is stored in a list object, it is the track object's attribute `self.coverages`. more about coverages see [Coverage](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#coverage) section.

@@ -1,10 +1,10 @@
 # Index
 
 + [Home](./Home)
-+ [Installation](./Installation.md)
-+ [Basic conceptions](./Basic-conceptions.md)
++ [Installation](./Installation)
++ [Basic conceptions](./Basic-conceptions)
 
 ## Tracks
-+ [Pseudo](./Pseudo.md)
-+ [BigWig and BedGraph](./BigWig-and-BedGraph.md)
-+ [Hi-C](./HiC.md)
++ [Pseudo](./Pseudo)
++ [BigWig and BedGraph](./BigWig-and-BedGraph)
++ [Hi-C](./HiC)

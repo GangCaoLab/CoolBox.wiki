@@ -1,4 +1,4 @@
-Hi-C related tracks.
+# Hi-C related tracks.
 
 ## Cool
 
@@ -43,5 +43,15 @@ The multi-resolution cooler file is suggested, you can use
 command to create multi-resolution cooler file
 from a single resolution cooler file.
 
-### 
+## HicCompare
+
+`HicCompare` track is for visualize the comparision of two Hi-C matrix.
+It will plot two interaction matrix at the same time with different color,
+and display it with matrix style.
+
+It constructed using two Cool track instance.
+
+example:
+
+![](./img/hic/hiccompare.png)
 

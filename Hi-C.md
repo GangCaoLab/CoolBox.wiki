@@ -1,4 +1,4 @@
-# Hi-C related tracks.
+Hi-C related tracks.
 
 ## Cool
 

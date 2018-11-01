@@ -1,6 +1,6 @@
 # Index
 
-+ [Home](./Home.md)
++ [Home](./Home)
 + [Installation](./Installation.md)
 + [Basic conceptions](./Basic-conceptions.md)
 

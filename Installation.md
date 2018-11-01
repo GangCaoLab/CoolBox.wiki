@@ -18,3 +18,10 @@ $ jupyter nbextension enable --py widgetsnbextension
 ```
 $ pip install coolbox
 ```
+
+## For Windows Users
+
+Because there are no suitable package for read bigWig file under Windows
+environment, CoolBox not support run on Windows natively for now.
+But you can use the WSL(Windows Subsystem for Linux) to run it.
+See [this](https://docs.microsoft.com/en-us/windows/wsl/install-win10)

@@ -1,0 +1,47 @@
+Hi-C related tracks.
+
+## Cool
+
+`Cool` track is for the
+[cooler](https://github.com/mirnylab/cooler) format Hi-C matrix
+data visualization.
+
+### Style
+
+There are three kinds of Hi-C matrix display style: `matrix`, `triangular` and `window`.
+
+examples:
+
+1. matrix style
+
+![](./img/hic/style_matrix.png)
+
+2. triangular style (default)
+
+![](./img/hic/style_triangular.png)
+
+3. window style
+
+![](./img/hic/style_window.png)
+
+The matrix style can setting via `style` argument when construct the track,
+or the ggplot like API, for example:
+
+``` Python
+>>> cool = Cool("path/to/your/sample.cool", style="matrix")
+>>> cool = Cool("path/to/your/sample.cool") + Style("matrix")
+```
+
+### Multi-resolution matrix
+
+Cooler file support multi-resolution interaction matrix storage,
+this feature allow us take appropriate resolution matrix data
+depending on the corresponding genome region size.
+
+The multi-resolution cooler file is suggested, you can use 
+[`cooler zoomify`](https://cooler.readthedocs.io/en/latest/cli.html#cooler-zoomify)
+command to create multi-resolution cooler file
+from a single resolution cooler file.
+
+### 
+

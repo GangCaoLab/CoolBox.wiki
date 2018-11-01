@@ -36,3 +36,9 @@ Examples:
 
 `ABCompartment` track is a special kind of `BigWig` track.
 It's negative and positive part has different color.
+
+## BedGraph
+
+Same to bigWig, suggest using bigWig format.
+You can convert bedgraph to bigWig, using
+[this tool](https://www.encodeproject.org/software/bedgraphtobigwig/).

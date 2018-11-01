@@ -15,10 +15,10 @@ Now, CoolBox support fllowing tracks:
 
 | Track Type  | CoolBox API | Description |
 | :---------: | :---------: | :---------: |
-| [XAxis](https://github.com/Nanguage/CoolBox/wiki/Pseudo#xaxis) | `coolbox.api.XAxis` | X axis of genome. |
-| [Spacer](https://github.com/Nanguage/CoolBox/wiki/Pseudo#spacer) | `coolbox.api.Spacer` | For add vertical space between two tracks. |
-| BigWig | `coolbox.api.BigWig` | Track of bigWig file. |
-| BedGraph | `coolbox.api.BedGraph` | Track of bedgraph file. |
+| [XAxis](./Pseudo.md#XAxis) | `coolbox.api.XAxis` | X axis of genome. |
+| [Spacer](./Pseudo.md#Spacer) | `coolbox.api.Spacer` | For add vertical space between two tracks. |
+| [BigWig](./BigWig-and-BedGraph.md#BigWig) | `coolbox.api.BigWig` | Track of bigWig file. |
+| [BedGraph](./BigWig-and-BedGraph.md#BedGraph) | `coolbox.api.BedGraph` | Track of bedgraph file. |
 | Bed | `coolbox.api.Bed` | Track of Bed file, for visualization genome annotation,like refSeq genes chromatin states. |
 | TAD | `coolbox.api.TAD` | Track for show TAD(topologically associated domains). |
 | Arcs | `coolbox.api.Arcs` | Show the chromosome interactions get from ChIA-PET or Hi-C data. |

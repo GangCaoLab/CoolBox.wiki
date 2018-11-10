@@ -23,6 +23,7 @@ Now, CoolBox support fllowing tracks:
 | TAD | `coolbox.api.TAD` | Track for show TAD(topologically associated domains). |
 | Arcs | `coolbox.api.Arcs` | Show the chromosome interactions get from ChIA-PET or Hi-C data. |
 | [Cool](./Hi\-C#Cool) | `coolbox.api.Cool` | Show the chromosome contact matrix from Hi-C data, accept [cooler](https://github.com/mirnylab/cooler)'s `.cool` format. |
+| [DotHiC](./Hi\-C#DotHiC) | `coolbox.api.DotHiC` | Show the chromosome contact matrix from Hi-C data, accept [`.hic`](https://github.com/aidenlab/juicer/wiki/Data#hic-files) file format. |
 | [HicCompare](./Hi\-C#HicCompare) | `coolbox.api.HicCompare` | Two HiC data on each half triangular matrix, for compare them  conveniently. |  
 
 You can create them by instantiation the classes in the `coolbox.api`. For example, create a XAxis track:

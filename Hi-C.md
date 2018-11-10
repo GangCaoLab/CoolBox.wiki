@@ -43,6 +43,11 @@ The multi-resolution cooler file is suggested, you can use
 command to create multi-resolution cooler file
 from a single resolution cooler file.
 
+## DotHiC
+
+Same to `Cool`,
+but for [`.hic`](https://github.com/aidenlab/juicer/wiki/Data#hic-files) file format.
+
 ## HicCompare
 
 `HicCompare` track is for visualize the comparision of two Hi-C matrix.

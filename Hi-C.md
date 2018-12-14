@@ -60,7 +60,7 @@ example:
 
 ![](./img/hic/hiccompare.png)
 
-## Virtual 4C
+## Virtual4C
 
 We can simulate the
 [4C](https://epigenie.com/epigenetics-research-methods-and-technology/chromatin-analysis/chromatin-conformation-analysis-3c-techniques/circularized-chromosome-conformation-capture-4c/)

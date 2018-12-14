@@ -17,4 +17,7 @@ chr1    872113  879175  chr1    933836  938416  1
 ...
 ```
 
+### Example
+
+![Arcs example](./img/pseudo/ex1.png)
 

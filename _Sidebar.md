@@ -8,3 +8,4 @@
 + [Pseudo](./Pseudo)
 + [BigWig and BedGraph](./BigWig-and-BedGraph)
 + [Hi-C](./Hi\-C)
++ [Arcs](./Arcs)

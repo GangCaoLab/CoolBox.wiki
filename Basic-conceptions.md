@@ -24,7 +24,8 @@ Now, CoolBox support fllowing tracks:
 | Arcs | `coolbox.api.Arcs` | Show the chromosome interactions get from ChIA-PET or Hi-C data. |
 | [Cool](./Hi\-C#Cool) | `coolbox.api.Cool` | Show the chromosome contact matrix from Hi-C data, accept [cooler](https://github.com/mirnylab/cooler)'s `.cool` format. |
 | [DotHiC](./Hi\-C#DotHiC) | `coolbox.api.DotHiC` | Show the chromosome contact matrix from Hi-C data, accept [`.hic`](https://github.com/aidenlab/juicer/wiki/Data#hic-files) file format. |
-| [HicCompare](./Hi\-C#HicCompare) | `coolbox.api.HicCompare` | Two HiC data on each half triangular matrix, for compare them  conveniently. |  
+| [HicCompare](./Hi\-C#HicCompare) | `coolbox.api.HicCompare` | Two HiC data on each half triangular matrix, for compare them conveniently. |  
+| [Virtual4C](./Hi\-C#Virtual4C) | `coolbox.api.Virtual4C` | Virtual 4C track, using Hi-C data to mimic 4C. |  
 
 You can create them by instantiation the classes in the `coolbox.api`. For example, create a XAxis track:
 ``` Python

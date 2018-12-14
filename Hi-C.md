@@ -60,3 +60,31 @@ example:
 
 ![](./img/hic/hiccompare.png)
 
+## Virtual 4C
+
+We can simulate the
+[4C](https://epigenie.com/epigenetics-research-methods-and-technology/chromatin-analysis/chromatin-conformation-analysis-3c-techniques/circularized-chromosome-conformation-capture-4c/)
+(one-vs-all) data from Hi-C (all-to-all) data using the `Virtual4C` track.
+
+#### Example:
+
+```Python
+from coolbox.api import *
+
+example_cool = "./data/cool/THP.cool"
+
+cool_track = Cool(example_cool, style="matrix")
+
+loci = ["chr2:27300000-27300000","chr2:30360000-30360000","chr2:35000000-35000000",]
+
+frame = XAxis() + cool_track + Spacer(0.5)
+for l in loci:
+    track = Virtual4C(cool_track, l, bin_width=5) + MinValue(0) + Title("Virtual 4C")
+    track +=  MaxValue(0.005)
+    frame += track
+frame *= Vlines(loci)
+
+bsr = Browser(frame)
+```
+
+![example_v4c](./img/hic/v4c.png)

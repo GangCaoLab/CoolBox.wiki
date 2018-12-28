@@ -20,7 +20,7 @@ Now, CoolBox support fllowing tracks:
 | [BigWig](./BigWig-and-BedGraph#BigWig) | `coolbox.api.BigWig` | Track of bigWig file. |
 | [BedGraph](./BigWig-and-BedGraph#BedGraph) | `coolbox.api.BedGraph` | Track of bedgraph file. |
 | Bed | `coolbox.api.Bed` | Track of Bed file, for visualization genome annotation,like refSeq genes chromatin states. |
-| TAD | `coolbox.api.TAD` | Track for show TAD(topologically associated domains). |
+| [TAD](./Hi\-C#TADs) | `coolbox.api.TAD` | Track for show TAD(topologically associated domains). |
 | [Arcs](./Arcs) | `coolbox.api.Arcs` | Show the chromosome interactions get from ChIA-PET or Hi-C data. |
 | [Cool](./Hi\-C#Cool) | `coolbox.api.Cool` | Show the chromosome contact matrix from Hi-C data, accept [cooler](https://github.com/mirnylab/cooler)'s `.cool` format. |
 | [DotHiC](./Hi\-C#DotHiC) | `coolbox.api.DotHiC` | Show the chromosome contact matrix from Hi-C data, accept [`.hic`](https://github.com/aidenlab/juicer/wiki/Data#hic-files) file format. |

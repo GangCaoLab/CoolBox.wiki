@@ -60,6 +60,33 @@ example:
 
 ![](./img/hic/hiccompare.png)
 
+## TADs
+
+Track for visualize Topologically associating domains(TADs).
+
+### Input file format
+
+TAD track take in a BED6 format, columns: `chrom, start, end, name, score, strand`. For example:
+
+```
+chr1    3960000 4680000 .       8.04021452320738        .
+chr1    4680000 6040000 .       9.289853575616824       .
+chr1    6760000 7720000 .       8.845406320476375       .
+chr1    8040000 8400000 .       7.784493363890497       .
+chr1    8400000 8920000 .       8.326231105461337       .
+chr1    9160000 9680000 .       7.956443786905575       .
+chr1    9800000 9920000 .       5.815968170886787       .
+chr1    9920000 10560000        .       8.585236142943076       .
+...
+```
+
+### example
+
+![TADs Track](./img/hic/TADs.png)
+
+In fact, for better observe the TADs calling result within Hi-C matrix context, visualize it with a Hi-C matrix together is a better choice.
+See [TAD Coverage](./Coverages#TADCoverage).
+
 ## Virtual4C
 
 We can simulate the

@@ -2,12 +2,12 @@ CoolBox draws on the API design of ggplot2, the idea of "Grammar of Graphics". I
 with `+` operator, just like in ggplot2. This allows us to create our own genome browser object easily and flexibly.
 
 There are 6 kinds of basic graphic elements defined in the CoolBox API:
-+ [Track](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#track)
-+ [Feature](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#feature)
-+ [Coverage](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#coverage)
-+ [Frame](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#frame)
-+ [Widgets Panel](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#browser-and-widget-panel)
-+ [Browser](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#browser-and-widget-panel)
++ [Track](https://github.com/GangCaoLab/CoolBox/wiki/Basic-conceptions#track)
++ [Feature](https://github.com/GangCaoLab/CoolBox/wiki/Basic-conceptions#feature)
++ [Coverage](https://github.com/GangCaoLab/CoolBox/wiki/Basic-conceptions#coverage)
++ [Frame](https://github.com/GangCaoLab/CoolBox/wiki/Basic-conceptions#frame)
++ [Widgets Panel](https://github.com/GangCaoLab/CoolBox/wiki/Basic-conceptions#browser-and-widget-panel)
++ [Browser](https://github.com/GangCaoLab/CoolBox/wiki/Basic-conceptions#browser-and-widget-panel)
 
 ## Track
 Track is the most basic element in CoolBox API. Track is used to represent a object which is associated with a chromosome interval. 
@@ -43,7 +43,7 @@ All track's properties(feature) which directly associate with it's appearance ar
 see [Feature](./Basic-conceptions#feature) section.
 
 ### Track's Coverages
-The coverages of a track is stored in a list object, it is the track object's attribute `self.coverages`. more about coverages see [Coverage](https://github.com/Nanguage/CoolBox/wiki/Basic-conceptions#coverage) section.
+The coverages of a track is stored in a list object, it is the track object's attribute `self.coverages`. more about coverages see [Coverage](https://github.com/GangCaoLab/CoolBox/wiki/Basic-conceptions#coverage) section.
 
 More detail about each kind of tracks, see their own wiki page.
 

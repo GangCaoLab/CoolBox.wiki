@@ -10,14 +10,14 @@ It let you explore the genomic data with super flexibility.
 
 Compose `Browser` instance with CoolBox API:
 
-![](https://github.com/Nanguage/CoolBox/blob/master/imgs/browser_compose_0.png)
+![](https://github.com/GangCaoLab/CoolBox/blob/master/imgs/browser_compose_0.png)
 
 Show browser:
 
-![](https://github.com/Nanguage/CoolBox/blob/master/imgs/browser_show_0.png)
+![](https://github.com/GangCaoLab/CoolBox/blob/master/imgs/browser_show_0.png)
 
 ## Installation and Usage:
 
 * [Installation page](./Installation): See how to install CoolBox.
-* [Jupyter notebook walkthrough](https://github.com/Nanguage/CoolBox/blob/master/demo/coolbox_guide.ipynb): More practical usage examples.
+* [Jupyter notebook walkthrough](https://github.com/GangCaoLab/CoolBox/blob/master/demo/coolbox_step_by_step.ipynb): More practical usage examples.
 * [Basic conceptions](./Basic-conceptions)
